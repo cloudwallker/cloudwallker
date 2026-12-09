@@ -38,3 +38,11 @@ Agent 工作流技能：[project-skill-builder-skill](https://github.com/cloudwa
 ## 试用一个项目
 
 打开仓库 README，先运行随附示例，再在本地使用自己的材料。提问或报告可复现的问题时，可在对应仓库发起 issue，并附上适合公开的小例子。
+
+## 后端与系统实验
+
+- [Compute Window](https://github.com/cloudwallker/compute-window) — 按团队配额与维护窗口安排 GPU 预约。
+- [PGScope MCP](https://github.com/cloudwallker/pgscope-mcp) — 用只读工具查看 PostgreSQL 查询计划。
+- [QueuePilot](https://github.com/cloudwallker/queuepilot) — 观察本地任务队列重试和恢复。
+- [DOMScope](https://github.com/cloudwallker/domscope) — 检查 HTML 数据集的跨划分重合与标签冲突。
+- [EdgePulse C](https://github.com/cloudwallker/edgepulse-c) — 在没有开发板的情况下复现遥测交付和故障处理。
