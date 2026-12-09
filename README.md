@@ -37,3 +37,11 @@ Also: [TableProof](https://github.com/cloudwallker/TableProof) for checking Exce
 ## Try a project
 
 Open its README, try the included example, then use your own input locally. For a question or reproducible problem, open an issue in that repository with a small example you can share publicly.
+
+## Backend and systems labs
+
+- [Compute Window](https://github.com/cloudwallker/compute-window) — Plan a GPU reservation around team quotas and maintenance.
+- [PGScope MCP](https://github.com/cloudwallker/pgscope-mcp) — Inspect a PostgreSQL query plan through read-only tools.
+- [QueuePilot](https://github.com/cloudwallker/queuepilot) — Observe retries and recovery in a local job queue.
+- [DOMScope](https://github.com/cloudwallker/domscope) — Audit cross-split overlap and label conflicts in an HTML dataset.
+- [EdgePulse C](https://github.com/cloudwallker/edgepulse-c) — Reproduce telemetry delivery and fault handling without a device.
