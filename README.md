@@ -5,6 +5,8 @@ I build practical tools for developers and researchers: local workflows, inspect
 
 English · [中文](README_ZH.md)
 
+[Find a tool](#find-a-tool) · [Literature by topic](#literature-by-topic) · [Research & writing](#research--writing) · [Backend and systems labs](#backend-and-systems-labs)
+
 ## Find a tool
 
 | Task | Open project |
@@ -20,7 +22,7 @@ English · [中文](README_ZH.md)
 
 ## Literature by topic
 
-Browse the reading notes or open a machine-readable index. Each catalog can export selected entries to BibTeX or RIS. Counts are from 12 December 2026.
+Browse the reading notes or open a machine-readable index. Use `--title` to narrow each catalog by keyword before exporting BibTeX or RIS. Counts are from 12 December 2026.
 
 | Topic | Entries | Index |
 | --- | ---: | --- |
