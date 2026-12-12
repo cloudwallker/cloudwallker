@@ -5,6 +5,19 @@ I build practical tools for developers and researchers: local workflows, inspect
 
 English · [中文](README_ZH.md)
 
+## Find a tool
+
+| Task | Open project |
+| --- | --- |
+| Review branch interactions | [branch-compare](https://github.com/cloudwallker/branch-compare#readme) |
+| Diagnose Actions caches | [cachescope](https://github.com/cloudwallker/cachescope#readme) |
+| Check receipts after a retry | [repoproof](https://github.com/cloudwallker/repoproof#readme) |
+| Rehearse a SQLite rollback | [migreplay](https://github.com/cloudwallker/migreplay#readme) |
+| Check ZIP filenames | [archive-preflight](https://github.com/cloudwallker/archive-preflight#readme) |
+| Inspect SVG readability | [figure-preflight](https://github.com/cloudwallker/figure-preflight#readme) |
+| Trace formula units | [unit-trace](https://github.com/cloudwallker/unit-trace#readme) |
+| Compare weighted choices | [tilttrace](https://github.com/cloudwallker/tilttrace#readme) |
+
 ## Start here
 
 Project entry points, organized by the task you want to do. Each repository has examples and instructions for getting started.

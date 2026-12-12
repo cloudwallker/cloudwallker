@@ -6,6 +6,19 @@
 
 [English](README.md) · 中文
 
+## 按任务找工具
+
+| 想做的事 | 直达项目 |
+| --- | --- |
+| 定位分支组合冲突 | [branch-compare](https://github.com/cloudwallker/branch-compare#readme) |
+| 分析自动构建中的缓存问题 | [cachescope](https://github.com/cloudwallker/cachescope#readme) |
+| 复核重试后的检查收据 | [repoproof](https://github.com/cloudwallker/repoproof#readme) |
+| 预演 SQLite 回滚 | [migreplay](https://github.com/cloudwallker/migreplay#readme) |
+| 检查压缩包文件名 | [archive-preflight](https://github.com/cloudwallker/archive-preflight#readme) |
+| 检查论文图件字号与线宽 | [figure-preflight](https://github.com/cloudwallker/figure-preflight#readme) |
+| 核对公式量纲 | [unit-trace](https://github.com/cloudwallker/unit-trace#readme) |
+| 比较加权决策 | [tilttrace](https://github.com/cloudwallker/tilttrace#readme) |
+
 ## 从这里开始
 
 下面是按用途整理的项目入口。各仓库都提供示例和上手说明。
