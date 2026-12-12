@@ -18,6 +18,21 @@ English · [中文](README_ZH.md)
 | Trace formula units | [unit-trace](https://github.com/cloudwallker/unit-trace#readme) |
 | Compare weighted choices | [tilttrace](https://github.com/cloudwallker/tilttrace#readme) |
 
+## Literature by topic
+
+Browse the reading notes or open a machine-readable index. Each catalog can export selected entries to BibTeX or RIS. Counts are from 12 December 2026.
+
+| Topic | Entries | Index |
+| --- | ---: | --- |
+| [LLMs and agents](https://github.com/cloudwallker/llm-agents-survey#readme) | 135 | [JSON](https://github.com/cloudwallker/llm-agents-survey/blob/main/bibliography.json) |
+| [Recommendation, search and personalization](https://github.com/cloudwallker/recommendation-search-personalization-survey#readme) | 96 | [JSON](https://github.com/cloudwallker/recommendation-search-personalization-survey/blob/main/bibliography.json) |
+| [Vision, graphics and 3D](https://github.com/cloudwallker/vision-graphics-3d-survey#readme) | 109 | [JSON](https://github.com/cloudwallker/vision-graphics-3d-survey/blob/main/bibliography.json) |
+| [Trustworthy machine learning](https://github.com/cloudwallker/trustworthy-ml-survey#readme) | 102 | [JSON](https://github.com/cloudwallker/trustworthy-ml-survey/blob/main/bibliography.json) |
+| [Security and privacy](https://github.com/cloudwallker/security-privacy-survey#readme) | 71 | [JSON](https://github.com/cloudwallker/security-privacy-survey/blob/main/bibliography.json) |
+| [Edge computing, networks and digital twins](https://github.com/cloudwallker/edge-computing-networks-digital-twins-survey#readme) | 72 | [JSON](https://github.com/cloudwallker/edge-computing-networks-digital-twins-survey/blob/main/bibliography.json) |
+| [Algorithms, optimization and control](https://github.com/cloudwallker/algorithms-optimization-control-survey#readme) | 142 | [JSON](https://github.com/cloudwallker/algorithms-optimization-control-survey/blob/main/bibliography.json) |
+| [Biomedical AI](https://github.com/cloudwallker/biomedical-ai-survey#readme) | 37 | [JSON](https://github.com/cloudwallker/biomedical-ai-survey/blob/main/bibliography.json) |
+
 ## Start here
 
 Project entry points, organized by the task you want to do. Each repository has examples and instructions for getting started.

@@ -19,6 +19,21 @@
 | 核对公式量纲 | [unit-trace](https://github.com/cloudwallker/unit-trace#readme) |
 | 比较加权决策 | [tilttrace](https://github.com/cloudwallker/tilttrace#readme) |
 
+## 按主题查文献
+
+按方向浏览阅读笔记，或直接查看结构化索引。每个目录均支持筛选后导出 BibTeX 和 RIS。条目数统计于 2026 年 12 月 12 日。
+
+| 方向 | 条目 | 索引 |
+| --- | ---: | --- |
+| [大语言模型与智能体](https://github.com/cloudwallker/llm-agents-survey/blob/main/README_ZH.md) | 135 | [JSON](https://github.com/cloudwallker/llm-agents-survey/blob/main/bibliography.json) |
+| [推荐、搜索与个性化](https://github.com/cloudwallker/recommendation-search-personalization-survey/blob/main/README_ZH.md) | 96 | [JSON](https://github.com/cloudwallker/recommendation-search-personalization-survey/blob/main/bibliography.json) |
+| [视觉、图形学与三维](https://github.com/cloudwallker/vision-graphics-3d-survey/blob/main/README_ZH.md) | 109 | [JSON](https://github.com/cloudwallker/vision-graphics-3d-survey/blob/main/bibliography.json) |
+| [可信机器学习](https://github.com/cloudwallker/trustworthy-ml-survey/blob/main/README_ZH.md) | 102 | [JSON](https://github.com/cloudwallker/trustworthy-ml-survey/blob/main/bibliography.json) |
+| [安全与隐私](https://github.com/cloudwallker/security-privacy-survey/blob/main/README_ZH.md) | 71 | [JSON](https://github.com/cloudwallker/security-privacy-survey/blob/main/bibliography.json) |
+| [边缘计算、网络与数字孪生](https://github.com/cloudwallker/edge-computing-networks-digital-twins-survey/blob/main/README_ZH.md) | 72 | [JSON](https://github.com/cloudwallker/edge-computing-networks-digital-twins-survey/blob/main/bibliography.json) |
+| [算法、优化与控制](https://github.com/cloudwallker/algorithms-optimization-control-survey/blob/main/README_ZH.md) | 142 | [JSON](https://github.com/cloudwallker/algorithms-optimization-control-survey/blob/main/bibliography.json) |
+| [生物医学人工智能](https://github.com/cloudwallker/biomedical-ai-survey/blob/main/README_ZH.md) | 37 | [JSON](https://github.com/cloudwallker/biomedical-ai-survey/blob/main/bibliography.json) |
+
 ## 从这里开始
 
 下面是按用途整理的项目入口。各仓库都提供示例和上手说明。
