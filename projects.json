@@ -1,0 +1,498 @@
+[
+  {
+    "name": "archive-preflight",
+    "category": "Delivery and diagnostics",
+    "category_zh": "发布与诊断",
+    "language": "Python",
+    "en": "Inspect ZIP name bytes, encoding candidates and platform collisions; validate rename plans and bounded extraction.",
+    "zh": "检查 ZIP 原始名称、编码候选与跨平台冲突，验证改名计划并执行受限提取。"
+  },
+  {
+    "name": "branch-compare",
+    "category": "Delivery and diagnostics",
+    "category_zh": "发布与诊断",
+    "language": "TypeScript",
+    "en": "Find branches that pass alone but fail together, using isolated Git copies and an offline matrix.",
+    "zh": "用隔离 Git 副本测试分支组合，定位单独通过、合并后失败的行为交互；离线双语矩阵与固定提交复现。"
+  },
+  {
+    "name": "cachescope",
+    "category": "Delivery and diagnostics",
+    "category_zh": "发布与诊断",
+    "language": "TypeScript",
+    "en": "Compare GitHub Actions workflows and two logs locally with source-linked evidence cards and an offline report.",
+    "zh": "本地对照 GitHub Actions 工作流与两次日志，以证据卡和来源定位解释差异并生成离线报告。"
+  },
+  {
+    "name": "CallTrace",
+    "category": "Delivery and diagnostics",
+    "category_zh": "发布与诊断",
+    "language": "Python",
+    "en": "Generate static Mermaid sequence diagrams from a function, with source locations, control flow, and unresolved calls.",
+    "zh": "从函数入口生成静态 Mermaid 时序图，标注源码位置、控制流与未解析调用。"
+  },
+  {
+    "name": "meaning-lock",
+    "category": "Delivery and diagnostics",
+    "category_zh": "发布与诊断",
+    "language": "TypeScript",
+    "en": "Review factual changes in rewrites locally: numbers, dates, qualifiers, links and code.",
+    "zh": "本地复核改写中的数字、日期、限定词、链接与代码；中英文界面，支持 HTML / JSON 报告。"
+  },
+  {
+    "name": "migreplay",
+    "category": "Delivery and diagnostics",
+    "category_zh": "发布与诊断",
+    "language": "Python",
+    "en": "Rehearse SQLite up/down migrations on synthetic data and locate data loss after schema restoration.",
+    "zh": "在合成 SQLite 数据上演练 up/down 迁移，定位结构恢复后的数据损失。"
+  },
+  {
+    "name": "packlens",
+    "category": "Delivery and diagnostics",
+    "category_zh": "发布与诊断",
+    "language": "TypeScript",
+    "en": "Explain npm package contents locally with rule evidence, virtual edits, shipping assertions and raw-byte budgets.",
+    "zh": "本地解释 npm 入包规则，虚拟试改打包配置，检查交付内容与原始字节预算。"
+  },
+  {
+    "name": "release-compare",
+    "category": "Delivery and diagnostics",
+    "category_zh": "发布与诊断",
+    "language": "TypeScript",
+    "en": "Create before-and-after release GIFs from paired screenshots, locally in your browser.",
+    "zh": "用对应截图在本地制作版本更新对照 GIF；三种模板、中英文界面与可复用项目文件。"
+  },
+  {
+    "name": "repoproof",
+    "category": "Delivery and diagnostics",
+    "category_zh": "发布与诊断",
+    "language": "JavaScript",
+    "en": "Verify local Git check receipts and export recent check history in Markdown or JSON handoff briefs.",
+    "zh": "核验本地 Git 检查收据，识别过期证据，按最近 N 条记录导出 Markdown 或 JSON 交接简报。"
+  },
+  {
+    "name": "SSE-Shrink",
+    "category": "Delivery and diagnostics",
+    "category_zh": "发布与诊断",
+    "language": "Python",
+    "en": "Shrink captured SSE failures with a Python predicate and export a pytest reproduction bundle.",
+    "zh": "用 Python 判定函数缩减 SSE 故障流，导出 pytest 复现包。"
+  },
+  {
+    "name": "toolpayload",
+    "category": "Delivery and diagnostics",
+    "category_zh": "发布与诊断",
+    "language": "TypeScript",
+    "en": "Offline MCP result-size budgets and field attribution with interactive HTML reports",
+    "zh": "离线 MCP 结果体积预算、字段归因与可交互 HTML 报告"
+  },
+  {
+    "name": "aftercare-agent",
+    "category": "Agents and retrieval",
+    "category_zh": "智能体与检索",
+    "language": "Python",
+    "en": "Investigate simulated refund tickets with human approval, durable recovery, and idempotent reconciliation.",
+    "zh": "模拟售后退款 Agent：调查工单、人工审批、持久任务恢复与幂等对账。"
+  },
+  {
+    "name": "backend-agent-portfolio",
+    "category": "Agents and retrieval",
+    "category_zh": "智能体与检索",
+    "language": "Python",
+    "en": "Three full-stack apps for bank receipt matching, evidence-based policy review and parcel backfill previews.",
+    "zh": "三个全栈项目：银行回单匹配、差旅政策核证与物流补录预览。"
+  },
+  {
+    "name": "contextfence",
+    "category": "Agents and retrieval",
+    "category_zh": "智能体与检索",
+    "language": "Python",
+    "en": "Permission-aware context delivery with grouped Grafana operations dashboards",
+    "zh": "权限感知的上下文交付服务与分区 Grafana 运维仪表盘"
+  },
+  {
+    "name": "DOMPilot",
+    "category": "Agents and retrieval",
+    "category_zh": "智能体与检索",
+    "language": "Python",
+    "en": "Learn browser agents through numbered DOM snapshots, constrained actions, and JSON traces.",
+    "zh": "用编号 DOM 快照、受约束动作与 JSON 轨迹，逐步学习浏览器 Agent。"
+  },
+  {
+    "name": "flowtrail-cli",
+    "category": "Agents and retrieval",
+    "category_zh": "智能体与检索",
+    "language": "Java",
+    "en": "A Java coding agent with bounded task plans, project memory, code retrieval, and MCP tools.",
+    "zh": "Java 编程 Agent，支持有界任务计划、项目记忆、代码检索与 MCP 工具。"
+  },
+  {
+    "name": "notetrail-rag",
+    "category": "Agents and retrieval",
+    "category_zh": "智能体与检索",
+    "language": "Java",
+    "en": "Evidence-backed local retrieval and Q&A with a readable web interface",
+    "zh": "带易读网页界面的本地检索与可追溯问答工具"
+  },
+  {
+    "name": "paicli-python",
+    "category": "Agents and retrieval",
+    "category_zh": "智能体与检索",
+    "language": "Python",
+    "en": "A Python coding agent and platform CLI with AST/BM25 retrieval, exact write approvals, and authenticated operations queries.",
+    "zh": "支持源码检索、精确写入审批与租户运维查询的Python CLI。"
+  },
+  {
+    "name": "pgscope-mcp",
+    "category": "Agents and retrieval",
+    "category_zh": "智能体与检索",
+    "language": "Python",
+    "en": "Read-only PostgreSQL tools for agents: explore schemas, query data, and diagnose SQL with execution-plan evidence.",
+    "zh": "面向 Agent 的 PostgreSQL 只读工具：查看结构、查询数据，依据执行计划诊断 SQL。"
+  },
+  {
+    "name": "pipe-rpc-bridge",
+    "category": "Agents and retrieval",
+    "category_zh": "智能体与检索",
+    "language": "Python",
+    "en": "Electron and Java for account-scoped Pi tasks on Linux, with signed APT upgrades on AMD64 and ARM64.",
+    "zh": "Electron 桌面端按账号给 Linux 设备上的 Pi 发任务，支持双架构签名升级和任务续看。"
+  },
+  {
+    "name": "toolgate-budget-lab",
+    "category": "Agents and retrieval",
+    "category_zh": "智能体与检索",
+    "language": "Python",
+    "en": "HTTP lab for PostgreSQL-backed tool-call budgets, idempotency and recovery across API processes.",
+    "zh": "基于 PostgreSQL 的跨 API 进程工具调用预算、幂等与故障恢复 HTTP 实验。"
+  },
+  {
+    "name": "compute-window",
+    "category": "Scheduling and infrastructure",
+    "category_zh": "调度与基础设施",
+    "language": "Python",
+    "en": "GPU scheduling with maintenance previews, quota-aware waitlists and atomic handoffs.",
+    "zh": "GPU 调度工作台，支持维护排期预演、配额候补与容量归还后自动分配。"
+  },
+  {
+    "name": "edgepulse-c",
+    "category": "Scheduling and infrastructure",
+    "category_zh": "调度与基础设施",
+    "language": "C",
+    "en": "Portable C device core with acknowledged telemetry, persistent configuration and fault simulation.",
+    "zh": "无需开发板的 C 设备内核，支持遥测确认重传、配置持久化与故障测试。"
+  },
+  {
+    "name": "flowtrail-console",
+    "category": "Scheduling and infrastructure",
+    "category_zh": "调度与基础设施",
+    "language": "Java",
+    "en": "Durable workflow run monitoring, event replay and recovery console",
+    "zh": "持久化工作流运行监控、事件回放与恢复控制台"
+  },
+  {
+    "name": "flowtrail-python",
+    "category": "Scheduling and infrastructure",
+    "category_zh": "调度与基础设施",
+    "language": "Python",
+    "en": "Tenant-aware Python AI workflows with recoverable DAGs, quotas, readiness checks and request diagnostics.",
+    "zh": "支持可恢复 DAG、租户配额、就绪探测与请求诊断的 Python AI 工作流平台。"
+  },
+  {
+    "name": "flowtrail-server",
+    "category": "Scheduling and infrastructure",
+    "category_zh": "调度与基础设施",
+    "language": "Java",
+    "en": "Durable Java workflow engine with a responsive execution console",
+    "zh": "具有响应式执行控制台的 Java 持久化工作流引擎"
+  },
+  {
+    "name": "queuepilot",
+    "category": "Scheduling and infrastructure",
+    "category_zh": "调度与基础设施",
+    "language": "Python",
+    "en": "Local job queue monitoring and control with a responsive web console",
+    "zh": "带响应式网页控制台的本地任务队列监控与管理工具"
+  },
+  {
+    "name": "chinese-image-text-retrieval-lab",
+    "category": "Data and experiments",
+    "category_zh": "数据与实验",
+    "language": "Python",
+    "en": "Chinese image-text retrieval experiments with a searchable visual gallery",
+    "zh": "中文图文检索实验与可搜索的图片画廊"
+  },
+  {
+    "name": "chong-laya",
+    "category": "Data and experiments",
+    "category_zh": "数据与实验",
+    "language": "Python",
+    "en": "Local Laya shopping-decision experiments with buy, wait and skip comparisons",
+    "zh": "本地 Laya 购物决策实验，对比买、等等与不买的模型倾向"
+  },
+  {
+    "name": "cpu-multimodal-rec-lab",
+    "category": "Data and experiments",
+    "category_zh": "数据与实验",
+    "language": "Python",
+    "en": "CPU FREEDOM adaptation with six missing-image treatments and five development-run reports on Amazon Baby features.",
+    "zh": "基于 Amazon Baby 图文特征的 CPU FREEDOM 适配，含六种缺图处理与五次开发运行报告。"
+  },
+  {
+    "name": "domscope",
+    "category": "Data and experiments",
+    "category_zh": "数据与实验",
+    "language": "Python",
+    "en": "Audit HTML dataset overlap and label conflicts offline. Search sample IDs and saved HTML or DOM previews.",
+    "zh": "离线审计 HTML 数据集重合与标签冲突，按样本 ID、HTML 或 DOM 预览搜索证据。"
+  },
+  {
+    "name": "edge-inference-lab",
+    "category": "Data and experiments",
+    "category_zh": "数据与实验",
+    "language": "Python",
+    "en": "CPU simulations of edge inference scheduling and accuracy–deadline pairing, with controlled experiments and event ledgers.",
+    "zh": "边缘推理调度与精度—期限配对的 CPU 模拟研究，含受控实验与事件账本。"
+  },
+  {
+    "name": "olist-business-analysis",
+    "category": "Data and experiments",
+    "category_zh": "数据与实验",
+    "language": "Python",
+    "en": "Olist commerce analysis with accessible Power BI report layouts",
+    "zh": "采用清晰布局和可访问说明的 Olist 电商分析 Power BI 报告"
+  },
+  {
+    "name": "tearag-learning-log",
+    "category": "Data and experiments",
+    "category_zh": "数据与实验",
+    "language": "Python",
+    "en": "TeaRAG learning notes on low-resource retrieval, PPR filtering and stopping diagnostics, with a three-example smoke-run summary.",
+    "zh": "TeaRAG 低资源检索、PPR 过滤与停止诊断学习记录，附三题流程检查摘要。"
+  },
+  {
+    "name": "tilttrace",
+    "category": "Data and experiments",
+    "category_zh": "数据与实验",
+    "language": "JavaScript",
+    "en": "Explore decisions offline, compare tied first choices, and replay the smallest weight shifts needed to tie.",
+    "zh": "离线分析决策敏感性，比较并列首选，重放其他选项追平所需的最小权重变化。"
+  },
+  {
+    "name": "figure-preflight",
+    "category": "Research and writing",
+    "category_zh": "研究与写作",
+    "language": "TypeScript",
+    "en": "Local SVG preflight for final-width text and stroke checks, four linked previews, and offline HTML/JSON reports.",
+    "zh": "本地 SVG 图件预检，按最终图宽检查字号与线宽，联动四幅预览并导出离线 HTML/JSON 报告。"
+  },
+  {
+    "name": "paper-workbench",
+    "category": "Research and writing",
+    "category_zh": "研究与写作",
+    "language": "JavaScript",
+    "en": "Local paper reading, evidence capture and research comparison workspace",
+    "zh": "本地论文阅读、证据记录与研究比较工作台"
+  },
+  {
+    "name": "TableProof",
+    "category": "Research and writing",
+    "category_zh": "研究与写作",
+    "language": "Python",
+    "en": "Local Excel-to-Markdown fidelity checks with source-cell evidence and HTML reports",
+    "zh": "本地 Excel 到 Markdown 逐格保真检查、来源证据与 HTML 报告"
+  },
+  {
+    "name": "unit-trace",
+    "category": "Research and writing",
+    "category_zh": "研究与写作",
+    "language": "Python",
+    "en": "Local scalar-formula workspace to trace units, find dimensional errors, and export recomputable experiments.",
+    "zh": "本地标量公式工作台，追踪单位、定位量纲错误，导出可复算实验。"
+  },
+  {
+    "name": "codex-student-tutor-skill",
+    "category": "Skills",
+    "category_zh": "实用技能",
+    "language": "Python",
+    "en": "Textbook-based primary, junior, and senior tutoring skills for Codex.",
+    "zh": "基于教材开展小学、初中与高中学习辅导的 Codex 技能。"
+  },
+  {
+    "name": "english-listening-video-skill",
+    "category": "Skills",
+    "category_zh": "实用技能",
+    "language": "Python",
+    "en": "Create natural, slower English listening videos with approved audio, bilingual captions, IPA and gentle animation.",
+    "zh": "用确认后的音轨制作自然慢讲英语听力视频，配中英字幕、IPA 音标与轻动画，含 36 秒演示。"
+  },
+  {
+    "name": "github-publish-skill",
+    "category": "Skills",
+    "category_zh": "实用技能",
+    "language": "Python",
+    "en": "Prepare and publish projects with privacy checks, your GitHub identity, and bilingual docs.",
+    "zh": "整理并发布项目，检查隐私与密钥，保留你的 GitHub 贡献者身份，配齐中英文文档。"
+  },
+  {
+    "name": "novelai-manga-skill",
+    "category": "Skills",
+    "category_zh": "实用技能",
+    "language": "Python",
+    "en": "An agent skill and offline renderer for manga storyboards, Chinese lettering and paired PNG exports.",
+    "zh": "漫画分镜与本地排版技能，支持中文嵌字，同时导出无字和有字两版 PNG。"
+  },
+  {
+    "name": "paper-figure-workflow-skill",
+    "category": "Skills",
+    "category_zh": "实用技能",
+    "language": "Python",
+    "en": "A skill for evidence-linked paper figures, editable sources, and revision-ready delivery.",
+    "zh": "关联证据、制作可编辑论文图件并支持返修交付的技能。"
+  },
+  {
+    "name": "project-skill-builder-skill",
+    "category": "Skills",
+    "category_zh": "实用技能",
+    "language": "Python",
+    "en": "An agent skill that inspects a project and builds project-specific skills.",
+    "zh": "分析项目并生成项目专用技能的 Agent 技能。"
+  },
+  {
+    "name": "resume-workbench-skill",
+    "category": "Skills",
+    "category_zh": "实用技能",
+    "language": "Python",
+    "en": "A skill for job-targeted Word and PDF resumes built from confirmed experience.",
+    "zh": "基于已确认经历，按目标岗位制作 Word 和 PDF 简历的技能。"
+  },
+  {
+    "name": "Reuse-Scout-skill",
+    "category": "Skills",
+    "category_zh": "实用技能",
+    "language": "Python",
+    "en": "An agent skill for engineering research, reusable components, and evidence-backed decisions.",
+    "zh": "开展工程研究、寻找可复用组件并提供决策证据的 Agent 技能。"
+  },
+  {
+    "name": "term-history-skill",
+    "category": "Skills",
+    "category_zh": "实用技能",
+    "language": "Python",
+    "en": "A research skill for tracing term origins, dissemination, and trends with verifiable evidence.",
+    "zh": "用可核验证据调查词条起源、传播与趋势的研究技能。"
+  },
+  {
+    "name": "video-recipe-extractor-skill",
+    "category": "Skills",
+    "category_zh": "实用技能",
+    "language": "Python",
+    "en": "A skill for turning cooking videos into recipe images with source frames and written steps.",
+    "zh": "从做菜视频提取真实画面、用量与步骤并制作菜谱长图的技能。"
+  },
+  {
+    "name": "codex-pet-focus",
+    "category": "Desktop and daily life",
+    "category_zh": "桌面与日常",
+    "language": "C#",
+    "en": "Local Windows task planning and focus timer beside the native Codex desktop pet",
+    "zh": "伴随 Codex 原桌宠的 Windows 本地任务计划与专注计时工具"
+  },
+  {
+    "name": "DocCollector",
+    "category": "Desktop and daily life",
+    "category_zh": "桌面与日常",
+    "language": "Python",
+    "en": "Local document search, preview and collection desktop app",
+    "zh": "本地文档搜索、预览与归集桌面工具"
+  },
+  {
+    "name": "everyday-toolkit",
+    "category": "Desktop and daily life",
+    "category_zh": "桌面与日常",
+    "language": "C#",
+    "en": "Local Windows content organizer and practical desktop tools",
+    "zh": "本地 Windows 内容整理与实用桌面工具集"
+  },
+  {
+    "name": "StudyFlow",
+    "category": "Desktop and daily life",
+    "category_zh": "桌面与日常",
+    "language": "TypeScript",
+    "en": "Offline Windows study planner, focus timer and activity review",
+    "zh": "离线 Windows 学习计划、专注计时与活动复盘工具"
+  },
+  {
+    "name": "yuri-calendar",
+    "category": "Desktop and daily life",
+    "category_zh": "桌面与日常",
+    "language": "CSS",
+    "en": "A 366-date yuri calendar with month navigation and shareable date details",
+    "zh": "全年 366 日期的百合主题日历，提供月份导航与可分享日期详情"
+  },
+  {
+    "name": "algorithms-optimization-control-survey",
+    "category": "Reading guides",
+    "category_zh": "专题综述",
+    "language": "Python",
+    "en": "A guided review of combinatorial optimization, online learning and control, with equations and thematic paper notes.",
+    "zh": "组合优化、在线学习与决策控制文献选读，含方法公式与主题论文解读。"
+  },
+  {
+    "name": "biomedical-ai-survey",
+    "category": "Reading guides",
+    "category_zh": "专题综述",
+    "language": "Python",
+    "en": "A guided biomedical AI review covering imaging, single-cell data and genomic modeling, with methods and equations.",
+    "zh": "生物医学 AI 文献选读，围绕影像、单细胞与基因组建模解释方法和公式。"
+  },
+  {
+    "name": "edge-computing-networks-digital-twins-survey",
+    "category": "Reading guides",
+    "category_zh": "专题综述",
+    "language": "Python",
+    "en": "A guided review of edge–cloud collaboration, resource scheduling and digital twins, with methods and equations.",
+    "zh": "边缘云协同、资源调度与数字孪生文献选读，含方法公式与主题论文解读。"
+  },
+  {
+    "name": "llm-agents-survey",
+    "category": "Reading guides",
+    "category_zh": "专题综述",
+    "language": "Python",
+    "en": "A guided review of retrieval-augmented generation, agent memory, tool use and efficient inference.",
+    "zh": "检索增强生成、智能体记忆、工具使用与高效推理文献选读，含方法公式与主题论文解读。"
+  },
+  {
+    "name": "recommendation-search-personalization-survey",
+    "category": "Reading guides",
+    "category_zh": "专题综述",
+    "language": "Python",
+    "en": "A guided review of recommendation, ranking and personalized retrieval, with methods, equations and paper notes.",
+    "zh": "推荐、排序与个性化检索文献选读，含方法公式、阅读路线与主题论文解读。"
+  },
+  {
+    "name": "security-privacy-survey",
+    "category": "Reading guides",
+    "category_zh": "专题综述",
+    "language": "Python",
+    "en": "A guided security and privacy review organized by threat models, privacy definitions and evaluation conditions.",
+    "zh": "以威胁模型、隐私定义与评价条件组织的安全隐私文献选读，含方法公式与主题论文解读。"
+  },
+  {
+    "name": "trustworthy-ml-survey",
+    "category": "Reading guides",
+    "category_zh": "专题综述",
+    "language": "Python",
+    "en": "A guided review of adversarial robustness, backdoors, calibration and multimodal reliability.",
+    "zh": "对抗鲁棒性、后门、置信校准与多模态可靠性文献选读，含方法公式与主题论文解读。"
+  },
+  {
+    "name": "vision-graphics-3d-survey",
+    "category": "Reading guides",
+    "category_zh": "专题综述",
+    "language": "Python",
+    "en": "A guided review of visual perception, 3D reconstruction, scene representations and controllable generation.",
+    "zh": "视觉感知、三维重建、场景表示与可控生成文献选读，含方法公式与主题论文解读。"
+  }
+]

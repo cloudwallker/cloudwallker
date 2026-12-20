@@ -2,8 +2,11 @@
 
 I build practical tools for developers and researchers: local workflows, inspectable results, and reusable source.
 
-
 English · [中文](README_ZH.md)
+
+**[Browse all 62 projects](PROJECTS.md)** · [Bilingual index](projects.json)
+
+Download this repository and run `python projects.py PostgreSQL read-only --language Python` with Python 3.9+ for offline search. Combine English and Chinese keywords, use `--zh` for Chinese summaries or `--json` for bilingual records.
 
 [Find a tool](#find-a-tool) · [Literature by topic](#literature-by-topic) · [Research & writing](#research--writing) · [Backend and systems labs](#backend-and-systems-labs)
 
@@ -22,7 +25,7 @@ English · [中文](README_ZH.md)
 
 ## Literature by topic
 
-Browse the reading notes or open a machine-readable index. Use `--title` to narrow each catalog by keyword before exporting BibTeX or RIS. Counts are from 12 December 2026.
+Browse the reading notes or open a machine-readable index. Use `--title` to narrow each catalog by keyword before exporting BibTeX or RIS. Use `--chapter 01 --output reading.md` to create a reading checklist. Counts checked on 20 December 2026.
 
 | Topic | Entries | Index |
 | --- | ---: | --- |
