@@ -4,7 +4,7 @@ I build practical tools for developers and researchers: local workflows, inspect
 
 English · [中文](README_ZH.md)
 
-**[Browse all 62 projects](PROJECTS.md)** · [Bilingual index](projects.json)
+**[Browse all 65 projects](PROJECTS.md)** · [Bilingual index](projects.json)
 
 Download this repository and run `python projects.py PostgreSQL read-only --language Python` with Python 3.9+ for offline search. Combine English and Chinese keywords, use `--zh` for Chinese summaries or `--json` for bilingual records.
 

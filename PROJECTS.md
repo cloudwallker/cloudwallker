@@ -46,6 +46,8 @@
 
 - **[pipe-rpc-bridge](https://github.com/cloudwallker/pipe-rpc-bridge#readme)** · Python — Electron and Java for account-scoped Pi tasks on Linux, with signed APT upgrades on AMD64 and ARM64.
 
+- **[TaskPilot](https://github.com/cloudwallker/TaskPilot#readme)** · Java — A Java agent runtime with iterative tool calling, cited document search, conversation memory and approval-gated writes.
+
 - **[toolgate-budget-lab](https://github.com/cloudwallker/toolgate-budget-lab#readme)** · Python — HTTP lab for PostgreSQL-backed tool-call budgets, idempotency and recovery across API processes.
 
 ## Scheduling and infrastructure
@@ -62,6 +64,8 @@
 
 - **[queuepilot](https://github.com/cloudwallker/queuepilot#readme)** · Python — Local job queue monitoring and control with a responsive web console
 
+- **[TraceLoom](https://github.com/cloudwallker/TraceLoom#readme)** · Java — Search microservice logs with a Java inverted index, follow requests across services, and benchmark against a full scan.
+
 ## Data and experiments
 
 - **[chinese-image-text-retrieval-lab](https://github.com/cloudwallker/chinese-image-text-retrieval-lab#readme)** · Python — Chinese image-text retrieval experiments with a searchable visual gallery
@@ -73,6 +77,8 @@
 - **[domscope](https://github.com/cloudwallker/domscope#readme)** · Python — Audit HTML dataset overlap and label conflicts offline. Search sample IDs and saved HTML or DOM previews.
 
 - **[edge-inference-lab](https://github.com/cloudwallker/edge-inference-lab#readme)** · Python — CPU simulations of edge inference scheduling and accuracy–deadline pairing, with controlled experiments and event ledgers.
+
+- **[modelbench](https://github.com/cloudwallker/modelbench#readme)** · Python — Reproducible inference and Agent evaluation with tensor batching, vLLM telemetry and Ray shards
 
 - **[olist-business-analysis](https://github.com/cloudwallker/olist-business-analysis#readme)** · Python — Olist commerce analysis with accessible Power BI report layouts
 

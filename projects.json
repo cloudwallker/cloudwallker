@@ -160,6 +160,14 @@
     "zh": "Electron 桌面端按账号给 Linux 设备上的 Pi 发任务，支持双架构签名升级和任务续看。"
   },
   {
+    "name": "TaskPilot",
+    "category": "Agents and retrieval",
+    "category_zh": "智能体与检索",
+    "language": "Java",
+    "en": "A Java agent runtime with iterative tool calling, cited document search, conversation memory and approval-gated writes.",
+    "zh": "Java 通用 Agent 运行时，支持多步工具调用、可溯源资料检索、会话记忆与写入审批。"
+  },
+  {
     "name": "toolgate-budget-lab",
     "category": "Agents and retrieval",
     "category_zh": "智能体与检索",
@@ -216,6 +224,14 @@
     "zh": "带响应式网页控制台的本地任务队列监控与管理工具"
   },
   {
+    "name": "TraceLoom",
+    "category": "Scheduling and infrastructure",
+    "category_zh": "调度与基础设施",
+    "language": "Java",
+    "en": "Search microservice logs with a Java inverted index, follow requests across services, and benchmark against a full scan.",
+    "zh": "Java 日志检索引擎，支持倒排索引、跨服务调用链回溯和全表扫描对照测试。"
+  },
+  {
     "name": "chinese-image-text-retrieval-lab",
     "category": "Data and experiments",
     "category_zh": "数据与实验",
@@ -254,6 +270,14 @@
     "language": "Python",
     "en": "CPU simulations of edge inference scheduling and accuracy–deadline pairing, with controlled experiments and event ledgers.",
     "zh": "边缘推理调度与精度—期限配对的 CPU 模拟研究，含受控实验与事件账本。"
+  },
+  {
+    "name": "modelbench",
+    "category": "Data and experiments",
+    "category_zh": "数据与实验",
+    "language": "Python",
+    "en": "Reproducible inference and Agent evaluation with tensor batching, vLLM telemetry and Ray shards",
+    "zh": "本机推理与 Agent 评测平台：批量推理、服务指标、Ray 分片与可复现实验"
   },
   {
     "name": "olist-business-analysis",

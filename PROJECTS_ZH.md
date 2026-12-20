@@ -46,6 +46,8 @@
 
 - **[pipe-rpc-bridge](https://github.com/cloudwallker/pipe-rpc-bridge#readme)** · Python — Electron 桌面端按账号给 Linux 设备上的 Pi 发任务，支持双架构签名升级和任务续看。
 
+- **[TaskPilot](https://github.com/cloudwallker/TaskPilot#readme)** · Java — Java 通用 Agent 运行时，支持多步工具调用、可溯源资料检索、会话记忆与写入审批。
+
 - **[toolgate-budget-lab](https://github.com/cloudwallker/toolgate-budget-lab#readme)** · Python — 基于 PostgreSQL 的跨 API 进程工具调用预算、幂等与故障恢复 HTTP 实验。
 
 ## 调度与基础设施
@@ -62,6 +64,8 @@
 
 - **[queuepilot](https://github.com/cloudwallker/queuepilot#readme)** · Python — 带响应式网页控制台的本地任务队列监控与管理工具
 
+- **[TraceLoom](https://github.com/cloudwallker/TraceLoom#readme)** · Java — Java 日志检索引擎，支持倒排索引、跨服务调用链回溯和全表扫描对照测试。
+
 ## 数据与实验
 
 - **[chinese-image-text-retrieval-lab](https://github.com/cloudwallker/chinese-image-text-retrieval-lab#readme)** · Python — 中文图文检索实验与可搜索的图片画廊
@@ -73,6 +77,8 @@
 - **[domscope](https://github.com/cloudwallker/domscope#readme)** · Python — 离线审计 HTML 数据集重合与标签冲突，按样本 ID、HTML 或 DOM 预览搜索证据。
 
 - **[edge-inference-lab](https://github.com/cloudwallker/edge-inference-lab#readme)** · Python — 边缘推理调度与精度—期限配对的 CPU 模拟研究，含受控实验与事件账本。
+
+- **[modelbench](https://github.com/cloudwallker/modelbench#readme)** · Python — 本机推理与 Agent 评测平台：批量推理、服务指标、Ray 分片与可复现实验
 
 - **[olist-business-analysis](https://github.com/cloudwallker/olist-business-analysis#readme)** · Python — 采用清晰布局和可访问说明的 Olist 电商分析 Power BI 报告
 

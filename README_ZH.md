@@ -4,7 +4,7 @@
 
 [English](README.md) · 中文
 
-**[浏览全部 62 个项目](PROJECTS_ZH.md)** · [双语索引](projects.json)
+**[浏览全部 65 个项目](PROJECTS_ZH.md)** · [双语索引](projects.json)
 
 下载本仓库后，可用 Python 3.9 或更高版本离线检索。输入 `python projects.py PostgreSQL 只读 --language Python --zh`，即可找到使用 Python 的 PostgreSQL 只读工具。可将中英文关键词组合使用，`--json` 输出完整双语记录。
 
